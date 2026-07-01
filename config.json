@@ -1,0 +1,9 @@
+{
+  "serviceMessage": null,
+  "minBuild": 1,
+  "acquisition": {
+    "timeoutMs": 20000,
+    "reinjectDelayMs": 1500,
+    "maxReinjects": 3
+  }
+}
